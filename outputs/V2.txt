@@ -1,0 +1,44 @@
+Sample 1
+{
+  "timestamp": "2026-12-27 08:15:30",
+  "level": "INFO",
+  "service": "user-service",
+  "error_code": null,
+  "retryable": false
+}
+
+Sample 2
+{
+  "timestamp": "2026-12-27 09:20:10",
+  "level": "ERROR",
+  "service": "payment-service",
+  "error_code": 504,
+  "retryable": true
+}
+
+Sample 3
+{
+  "timestamp": "2026-12-27 09:45:00",
+  "level": "ERROR",
+  "service": "auth-service",
+  "error_code": 401,
+  "retryable": false
+}
+
+Sample 4
+{
+  "timestamp": "2026-12-27 10:05:15",
+  "level": "ERROR",
+  "service": "database-service",
+  "error_code": null,
+  "retryable": true
+}
+
+Sample 5
+{
+  "timestamp": null,
+  "level": "WARNING",
+  "service": "cache-service",
+  "error_code": null,
+  "retryable": false
+}

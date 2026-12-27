@@ -1,0 +1,89 @@
+Sample 1
+Anda adalah Senior Site Reliability Engineer (SRE) yang bertugas membangun pipeline parsing log otomatis.
+Ubah log mentah di dalam delimiter """ menjadi SATU objek JSON murni (tanpa markdown backticks ```json dan tanpa penjelasan tambahan) sesuai skema:
+{timestamp, level, service, error_code, retryable}.
+
+Contoh 1 (Normal):
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2 (Edge Case - tanpa timestamp & kode error):
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+2026-12-27 08:15:30 INFO [user-service] User login successful
+"""
+
+Sample 2
+Anda adalah Senior Site Reliability Engineer (SRE) yang bertugas membangun pipeline parsing log otomatis.
+Ubah log mentah di dalam delimiter """ menjadi SATU objek JSON murni (tanpa markdown backticks ```json dan tanpa penjelasan tambahan) sesuai skema:
+{timestamp, level, service, error_code, retryable}.
+
+Contoh 1 (Normal):
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2 (Edge Case - tanpa timestamp & kode error):
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+2026-12-27 09:20:10 ERROR [payment-service] Payment gateway timeout (code 504)
+"""
+
+Sample 3
+Anda adalah Senior Site Reliability Engineer (SRE) yang bertugas membangun pipeline parsing log otomatis.
+Ubah log mentah di dalam delimiter """ menjadi SATU objek JSON murni (tanpa markdown backticks ```json dan tanpa penjelasan tambahan) sesuai skema:
+{timestamp, level, service, error_code, retryable}.
+
+Contoh 1 (Normal):
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2 (Edge Case - tanpa timestamp & kode error):
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+2026-12-27 09:45:00 ERROR [auth-service] Invalid credentials (code 401)
+"""
+
+Sample 4
+Anda adalah Senior Site Reliability Engineer (SRE) yang bertugas membangun pipeline parsing log otomatis.
+Ubah log mentah di dalam delimiter """ menjadi SATU objek JSON murni (tanpa markdown backticks ```json dan tanpa penjelasan tambahan) sesuai skema:
+{timestamp, level, service, error_code, retryable}.
+
+Contoh 1 (Normal):
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2 (Edge Case - tanpa timestamp & kode error):
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+2026-12-27 10:05:15 ERROR [database-service] Connection lost
+"""
+
+Sample 5
+Anda adalah Senior Site Reliability Engineer (SRE) yang bertugas membangun pipeline parsing log otomatis.
+Ubah log mentah di dalam delimiter """ menjadi SATU objek JSON murni (tanpa markdown backticks ```json dan tanpa penjelasan tambahan) sesuai skema:
+{timestamp, level, service, error_code, retryable}.
+
+Contoh 1 (Normal):
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2 (Edge Case - tanpa timestamp & kode error):
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+WARNING [cache-service] Cache memory almost full
+"""

@@ -1,0 +1,38 @@
+Sample 1
+{
+  "timestamp": "2026-12-27 08:15:30",
+  "level": "INFO",
+  "service": "user-service",
+  "message": "User login successful"
+}
+
+Sample 2
+{
+  "timestamp": "2026-12-27 09:20:10",
+  "level": "ERROR",
+  "service": "payment-service",
+  "message": "Payment gateway timeout (code 504)"
+}
+
+Sample 3
+{
+  "timestamp": "2026-12-27 09:45:00",
+  "level": "ERROR",
+  "service": "auth-service",
+  "message": "Invalid credentials (code 401)"
+}
+
+Sample 4
+{
+  "timestamp": "2026-12-27 10:05:15",
+  "level": "ERROR",
+  "service": "database-service",
+  "message": "Connection lost"
+}
+
+Sample 5
+{
+  "level": "WARNING",
+  "service": "cache-service",
+  "message": "Cache memory almost full"
+}

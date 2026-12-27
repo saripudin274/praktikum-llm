@@ -1,0 +1,124 @@
+Sample 1
+Anda adalah Senior Site Reliability Engineer (SRE) spesialis observabilitas sistem.
+Ubah baris log di dalam delimiter """ menjadi SATU objek JSON valid yang langsung lolos parsing json.loads() Python.
+
+Aturan Ekstraksi & Fallback:
+1. timestamp: Ambil format YYYY-MM-DD HH:MM:SS. Jika tidak ada, isi null.
+2. level: Normalisasi menjadi huruf kapital (INFO, WARNING, atau ERROR).
+3. service: Ekstrak nama layanan di dalam tanda kurung siku [].
+4. error_code: Ekstrak angka integer kode error. Jika tidak ada, isi null.
+5. retryable: Set true HANYA jika error bersifat sementara (HTTP 502/503/504 atau connection/timeout error). Selain itu set false.
+6. Verifikasi internal sebelum menjawab: pastikan tidak ada koma berlebih (trailing comma), gunakan tanda kutip ganda ("), dan JANGAN keluarkan teks apa pun atau blok markdown ``` di luar objek JSON.
+
+Contoh 1:
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2:
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+2026-12-27 08:15:30 INFO [user-service] User login successful
+"""
+
+Sample 2
+Anda adalah Senior Site Reliability Engineer (SRE) spesialis observabilitas sistem.
+Ubah baris log di dalam delimiter """ menjadi SATU objek JSON valid yang langsung lolos parsing json.loads() Python.
+
+Aturan Ekstraksi & Fallback:
+1. timestamp: Ambil format YYYY-MM-DD HH:MM:SS. Jika tidak ada, isi null.
+2. level: Normalisasi menjadi huruf kapital (INFO, WARNING, atau ERROR).
+3. service: Ekstrak nama layanan di dalam tanda kurung siku [].
+4. error_code: Ekstrak angka integer kode error. Jika tidak ada, isi null.
+5. retryable: Set true HANYA jika error bersifat sementara (HTTP 502/503/504 atau connection/timeout error). Selain itu set false.
+6. Verifikasi internal sebelum menjawab: pastikan tidak ada koma berlebih (trailing comma), gunakan tanda kutip ganda ("), dan JANGAN keluarkan teks apa pun atau blok markdown ``` di luar objek JSON.
+
+Contoh 1:
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2:
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+2026-12-27 09:20:10 ERROR [payment-service] Payment gateway timeout (code 504)
+"""
+
+Sample 3
+Anda adalah Senior Site Reliability Engineer (SRE) spesialis observabilitas sistem.
+Ubah baris log di dalam delimiter """ menjadi SATU objek JSON valid yang langsung lolos parsing json.loads() Python.
+
+Aturan Ekstraksi & Fallback:
+1. timestamp: Ambil format YYYY-MM-DD HH:MM:SS. Jika tidak ada, isi null.
+2. level: Normalisasi menjadi huruf kapital (INFO, WARNING, atau ERROR).
+3. service: Ekstrak nama layanan di dalam tanda kurung siku [].
+4. error_code: Ekstrak angka integer kode error. Jika tidak ada, isi null.
+5. retryable: Set true HANYA jika error bersifat sementara (HTTP 502/503/504 atau connection/timeout error). Selain itu set false.
+6. Verifikasi internal sebelum menjawab: pastikan tidak ada koma berlebih (trailing comma), gunakan tanda kutip ganda ("), dan JANGAN keluarkan teks apa pun atau blok markdown ``` di luar objek JSON.
+
+Contoh 1:
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2:
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+2026-12-27 09:45:00 ERROR [auth-service] Invalid credentials (code 401)
+"""
+
+Sample 4
+Anda adalah Senior Site Reliability Engineer (SRE) spesialis observabilitas sistem.
+Ubah baris log di dalam delimiter """ menjadi SATU objek JSON valid yang langsung lolos parsing json.loads() Python.
+
+Aturan Ekstraksi & Fallback:
+1. timestamp: Ambil format YYYY-MM-DD HH:MM:SS. Jika tidak ada, isi null.
+2. level: Normalisasi menjadi huruf kapital (INFO, WARNING, atau ERROR).
+3. service: Ekstrak nama layanan di dalam tanda kurung siku [].
+4. error_code: Ekstrak angka integer kode error. Jika tidak ada, isi null.
+5. retryable: Set true HANYA jika error bersifat sementara (HTTP 502/503/504 atau connection/timeout error). Selain itu set false.
+6. Verifikasi internal sebelum menjawab: pastikan tidak ada koma berlebih (trailing comma), gunakan tanda kutip ganda ("), dan JANGAN keluarkan teks apa pun atau blok markdown ``` di luar objek JSON.
+
+Contoh 1:
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2:
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+2026-12-27 10:05:15 ERROR [database-service] Connection lost
+"""
+
+Sample 5
+Anda adalah Senior Site Reliability Engineer (SRE) spesialis observabilitas sistem.
+Ubah baris log di dalam delimiter """ menjadi SATU objek JSON valid yang langsung lolos parsing json.loads() Python.
+
+Aturan Ekstraksi & Fallback:
+1. timestamp: Ambil format YYYY-MM-DD HH:MM:SS. Jika tidak ada, isi null.
+2. level: Normalisasi menjadi huruf kapital (INFO, WARNING, atau ERROR).
+3. service: Ekstrak nama layanan di dalam tanda kurung siku [].
+4. error_code: Ekstrak angka integer kode error. Jika tidak ada, isi null.
+5. retryable: Set true HANYA jika error bersifat sementara (HTTP 502/503/504 atau connection/timeout error). Selain itu set false.
+6. Verifikasi internal sebelum menjawab: pastikan tidak ada koma berlebih (trailing comma), gunakan tanda kutip ganda ("), dan JANGAN keluarkan teks apa pun atau blok markdown ``` di luar objek JSON.
+
+Contoh 1:
+Input: """2026-12-27 08:00:00 ERROR [order-service] Downstream unavailable (code 503)"""
+Output: {"timestamp": "2026-12-27 08:00:00", "level": "ERROR", "service": "order-service", "error_code": 503, "retryable": true}
+
+Contoh 2:
+Input: """WARNING [worker-service] Queue latency high"""
+Output: {"timestamp": null, "level": "WARNING", "service": "worker-service", "error_code": null, "retryable": false}
+
+Log Input:
+"""
+WARNING [cache-service] Cache memory almost full
+"""

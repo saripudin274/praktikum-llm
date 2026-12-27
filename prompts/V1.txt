@@ -1,0 +1,10 @@
+Ubah baris log server berikut menjadi format JSON:
+2026-12-27 08:15:30 INFO [user-service] User login successful
+
+2026-12-27 09:20:10 ERROR [payment-service] Payment gateway timeout (code 504)
+
+2026-12-27 09:45:00 ERROR [auth-service] Invalid credentials (code 401)
+
+2026-12-27 10:05:15 ERROR [database-service] Connection lost
+
+WARNING [cache-service] Cache memory almost full
